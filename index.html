@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Meta Tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e1e1e">
+  <meta name="description" content="Nishant Kumar's personal portfolio showcasing web development skills, projects, and contact information.">
+
+  <!-- Webpage's Title -->
+  <title>Portfolio | Nishant Kumar</title>
+
+  <!-- Font Optimization -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fetching Icons -->
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Material+Icons+Round&family=Quicksand:wght@400;600&display=swap" 
+    rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="toast-container" role="status" aria-live="polite"></div>
+    <header id="home" role="banner">
+        <nav aria-label="Primary navigation" id="NavBar" role="navigation">
+            <div class="name" aria-label="Site logo, Nishant Kumar">
+                <span class="letter0">&lt;/></span>
+                <span class="letter1">N</span><span class="letter2">i</span>
+                <span class="letter3">s</span><span class="letter4">h</span>
+                <span class="letter5">a</span><span class="letter6">n</span>
+                <span class="letter7">t</span>
+                <pre class="letter8"> </pre>
+                <span class="letter9">K</span><span class="letter10">u</span>
+                <span class="letter11">m</span><span class="letter12">a</span>
+                <span class="letter13">r</span>
+            </div>
+            <div class="Toggle-Navigation" aria-describedby="Click To Toggle Navigation Bar" tabindex="0" role="button" aria-pressed="false">
+                <i class="material-icons-round nav-toggle-btn" id="navToggleBtn" aria-hidden="true" tabindex="0">expand_less</i>
+            </div>
+            <!-- Main CheckBox -->
+            <input id="checkbox-active" type="checkbox" hidden aria-hidden="true">
+            <!-- Open Button -->
+            <label for="checkbox-active" class="open-btn" aria-label="Open navigation menu" aria-controls="primary-links" tabindex="0" role="button" aria-pressed="false">
+                <i class="material-icons-round" aria-hidden="true">menu</i>
+            </label>
+            <label for="checkbox-active" aria-hidden="true" id="overlay" tabindex="-1"></label>
+            <div class="links-container" aria-label="Main site links" id="primary-links" role="menubar">
+                
+                <!-- Close Button  -->
+                <label for="checkbox-active" class="close-btn" aria-label="Close navigation menu" tabindex="0" role="button" aria-pressed="false">
+                    <i class="material-icons-round" aria-hidden="true">close</i>
+                </label>
+                <hr class="hr">
+                <a draggable="false" href="#Home" aria-current="page" role="menuitem" tabindex="0">Home</a>
+                <a draggable="false" href="#About" role="menuitem" tabindex="0">About</a>
+                <a draggable="false" href="#Skills" role="menuitem" tabindex="0">Skills</a>
+                <a draggable="false" href="#Projects" role="menuitem" tabindex="0">Projects</a>
+                <a draggable="false" href="#Contact" role="menuitem" tabindex="0">Contact</a>
+                <hr class="hr">
+
+                <input id="darkmode-toggle" type="checkbox" hidden aria-checked="false"
+                    aria-label="Toggle dark or light theme" role="switch" aria-hidden="false" tabindex="0">
+                <label for="darkmode-toggle" class="ThemeModeBox" aria-label="Theme mode: toggle light or dark" role="button" aria-pressed="false">
+                    <i class="material-icons-round dark-icon" aria-hidden="true">dark_mode</i>
+                    <i class="material-icons-round light-icon" aria-hidden="true">light_mode</i>
+                </label>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="main" role="main" tabindex="-1">
+        <section class="Sections HomeSection" aria-labelledby="home-heading" id="Home" role="region">
+            <div id="tsparticles" aria-hidden="true"></div>
+            <div class="flex-description">
+                <h1 class="responsiveHEAD" id="home-heading">
+                    Hey There!<br>
+                    I am <i class="blue-letter">Nishant</i> <i class="blue-letter">Kumar</i>
+                </h1>
+                <hr class="shorthr" style="margin: 10px 0;" aria-hidden="true">
+                <p class="about-description">
+                    A &nbsp; [ <span class="blue-letter text" style="font-size: 1.5em; font-weight: bold;">Front-end developer</span> ] &nbsp; skilled in HTML, CSS, and JavaScript.<br>
+                    I focus on building responsive, user-friendly websites with clean code and modern design principles.
+                </p>
+                
+                <hr class="center-aligned-divider" aria-hidden="true">
+
+                <!-- CTA Buttons  -->
+                <div class="parent-gradient-box" role="group" aria-label="Call to action links">
+                    <div class="gradient-box">
+                        <a href="#About" tabindex="0" role="button" aria-label="Learn more about me">Learn More</a>
+                    </div>
+                    <div class="gradient-box">
+                        <a href="#Contact" tabindex="0" role="button" aria-label="Contact Me">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+            <div class="img-parent">
+                <img class="self-img"
+                    alt="A professional illustration of Nishant Kumar, web developer"
+                    src="https://imgs.search.brave.com/tSmCBAY017GWb5Ivx-32oIzdynKotmLoL6sdEG9yv3Q/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG5p/Lmljb25zY291dC5j/b20vaWxsdXN0cmF0/aW9uL3ByZW1pdW0v/dGh1bWIvc21pbGlu/Zy1wcm9maWxlLW1h/bGUtYXZhdGFyLWls/bHVzdHJhdGlvbi1z/dmctZG93bmxvYWQt/cG5nLTEwOTU1NTM5/LnBuZw"
+                    loading="eager"
+                    fetchpriority="high"
+                    tabindex="0">
+            </div>
+        </section>
+        <hr class="linear-gradient-divider" aria-hidden="true">
+        <section class="Sections AboutSection" aria-labelledby="about-heading" id="About" role="region">
+            <div class="flex-description">
+                <h2 class="flex-head" id="about-heading">
+                    <div><i class="blue-letter">A</i>bout Me</div>
+                    <!-- <hr class="shorthr" aria-hidden="true"> -->
+                </h2>
+            </div>
+        </section>
+        <hr class="linear-gradient-divider" aria-hidden="true">
+        <section class="Sections SkillSection" aria-labelledby="skills-heading" id="Skills" role="region">
+            <section class="child1">
+                <div class="flex-description">
+                    <h2 class="flex-head" id="skills-heading">
+                        <div><i class="blue-letter">S</i>kills & <i class="blue-letter">A</i>bilities</div>
+                        <!-- <hr class="shorthr" aria-hidden="true"> -->
+                    </h2>
+                </div>
+            </section>
+            <section class="cards child2" aria-label="Skills and abilities cards" role="list">
+
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">code</i>
+                        <h3>HTML5</h3>
+                        <p>Semantic, accessible, and SEO-friendly structure.</p>
+                    </div>
+                    
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">brush</i>
+                        <h3>CSS3</h3>
+                        <p>Modern layouts with Flexbox, Grid, and animations.</p>
+                    </div>
+                    
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">data_object</i>
+                        <h3>JavaScript</h3>
+                        <p>Interactive features, DOM manipulation, and ES6+.</p>
+                    </div>
+                    
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">devices</i>
+                        <h3>Responsive Design</h3>
+                        <p>Optimized layouts for mobile, tablet, and desktop.</p>
+                    </div>
+                    
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">palette</i>
+                        <h3>UI/UX Basics</h3>
+                        <p>Clean, user-friendly, and consistent design principles.</p>
+                    </div>
+                    
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">storage</i>
+                        <h3>Git & GitHub</h3>
+                        <p>Version control, collaboration, and project hosting.</p>
+                    </div>
+                    
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">dns</i>
+                        <h3>Backend Basics</h3>
+                        <p>Introduction to servers, APIs, and databases.</p>
+                    </div>
+                    
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">security</i>
+                        <h3>Authentication</h3>
+                        <p>Fundamentals of login systems, sessions, and JWT.</p>
+                    </div>
+                    
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">api</i>
+                        <h3>APIs</h3>
+                        <p>RESTful services and fetching data with JSON.</p>
+                    </div>
+                    
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">speed</i>
+                        <h3>Performance</h3>
+                        <p>Optimized loading, caching, and efficient rendering.</p>
+                    </div>
+                    
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">cloud_upload</i>
+                        <h3>Deployment</h3>
+                        <p>Hosting projects on platforms like Netlify, Vercel, and GitHub Pages.</p>
+                    </div>
+                    
+                    <div class="card" role="listitem" tabindex="0">
+                        <i class="material-icons-round" aria-hidden="true">insights</i>
+                        <h3>Continuous Learning</h3>
+                        <p>Exploring new frameworks, libraries, and coding practices.</p>
+                    </div>
+                    
+            </section>
+        </section>
+        <hr class="linear-gradient-divider" aria-hidden="true">
+        <section class="Sections ProjectSection" aria-labelledby="projects-heading" id="Projects" role="region">
+            <div class="flex-description">
+                <h2 class="flex-head" id="projects-heading">
+                    <div><i class="blue-letter">P</i>rojects</div>
+                    <!-- <hr class="shorthr" aria-hidden="true"> -->
+                </h2>
+            </div>
+        </section>
+        <hr class="linear-gradient-divider" aria-hidden="true">
+        <section class="Sections ContactSection" aria-labelledby="contact-heading" id="Contact" role="region">
+            <div class="flex-description">
+                <h2 class="flex-head" id="contact-heading">
+                    <div><i class="blue-letter">C</i>ontact <i class="blue-letter">M</i>e</div>
+                    <!-- <hr class="shorthr" aria-hidden="true"> -->
+                </h2>
+            </div>
+            <div class="flexParent-Contact">
+                <section class="ContactForm" aria-label="Contact form section">
+                    <form id="contact-form" novalidate role="form" aria-labelledby="contact-heading">
+                        <fieldset>
+                            <legend>
+                                <h1>
+                                    <span class="muted-clr">Get in</span> 
+                                    <span class="blue-letter">Touch</span>
+                                </h1>
+                                <hr class="center-aligned-divider" style="margin-top:.5em;width:60%" aria-hidden="true">
+                            </legend>
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input id="name" name="Name" placeholder="Enter your name" required tabindex="0" aria-required="true" autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input id="email" type="email" name="Email" placeholder="Enter your email" required tabindex="0" aria-required="true" autocomplete="email">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="Message" placeholder="Write your message" required rows="3" tabindex="0" aria-required="true"></textarea>
+                            </div>
+                            <div style="display:flex;justify-content:center;align-items:center">
+                                <hr class="center-aligned-divider" style="margin-top: 1.25rem;" aria-hidden="true">
+                            </div>
+                            <div class="buttons-container" role="group" aria-label="Form actions">
+                                <button id="submit" type="submit" tabindex="0" aria-label="Submit form">
+                                    <span class="button-text">Submit</span>
+                                    <!-- Icons That will only show on hover -->
+                                    <div class="hover-to-see">
+                                        <i class="material-icons-round" aria-hidden="true">send_and_archive</i>
+                                    </div>
+                                </button>
+                                <button id="reset" type="reset" tabindex="0" aria-label="Clear form">
+                                    <span class="button-text">Clear</span>
+                                    <!-- Icons That will only show on hover -->
+                                    <div class="hover-to-see">
+                                        <i class="material-icons-round" aria-hidden="true">clear_all</i>
+                                    </div>
+                                </button>
+                            </div>
+                        </fieldset>
+                    </form>
+                </section>
+
+            <!--<div> -->
+                    <section class="SocialLinks" aria-label="Social links" tabindex="0">
+                        <form></form>
+                    </section>
+
+                <!--<section class="SocialLinks" aria-label="Social links" tabindex="0">
+                        <form></form>
+                    </section>
+                </div>  -->
+
+            </div>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.0/tsparticles.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
